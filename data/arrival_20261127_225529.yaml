@@ -1,0 +1,15 @@
+time: '2026-11-27 22:55:29'
+frame: body (robot center, x forward, y left)
+n_scans: 16
+back_wall_dist_m: 0.8621743073371607
+back_wall_dist_std_m: 0.05718680052470551
+heading_err_deg: -5.501528654467113
+heading_std_deg: 8.44857964029649
+left_wall_m: 0.8137920326664962
+right_wall_m: -0.7127396959579344
+lateral_offset_to_cabin_center_m: 0.06373928253433964
+lateral_source: side walls
+cabin_width_m: 1.6265027666104075
+back_wall_extent_m:
+- -0.91485172213193
+- 1.1160752606757334
